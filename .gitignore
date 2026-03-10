@@ -1,0 +1,21 @@
+# Arquivos locais
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Configuração local
+config.json
+
+# Saída do processo
+saida/
+*.log
+~$*.xlsx
+
+# Arquivos legados sanitizados locais
+dados_exemplo/*legacy_sanitizado*

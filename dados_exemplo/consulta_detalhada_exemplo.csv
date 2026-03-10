@@ -1,0 +1,7 @@
+Fatura;Carteira;Apolice;Nom_Sacado;Retencao;Tributo.1;Nom_Contrib
+1001;A1;9001;Cliente Exemplo Alfa Ltda;11/02/2026;56,19;Seguradora Exemplo S.A.
+1002;A1;9002;Cliente Exemplo Beta S.A.;11/02/2026;402,74;Seguradora Exemplo S.A.
+1003;A2;9003;Cliente Exemplo Gama Ltda;12/02/2026;2434,06;Seguradora Exemplo S.A.
+1004;A2;9004;Cliente Exemplo Delta Ltda;12/02/2026;1319,33;Seguradora Exemplo S.A.
+1005;A3;9005;Cliente Exemplo Epsilon S.A.;13/02/2026;907,74;Seguradora Exemplo S.A.
+1006;A3;9006;Cliente Exemplo Zeta Ltda;14/02/2026;150,00;Seguradora Exemplo S.A.

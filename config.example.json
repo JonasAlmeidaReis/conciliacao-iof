@@ -1,0 +1,25 @@
+{
+  "entrada": {
+    "arquivo_razao": "dados_exemplo/razao_exemplo.xlsx",
+    "aba_razao": "RAZAO_IOF",
+    "arquivo_consulta": "dados_exemplo/consulta_detalhada_exemplo.csv",
+    "separador_consulta": ";",
+    "encoding_consulta": "utf-8"
+  },
+  "saida": {
+    "arquivo_comparacao": "saida/comparacao_iof.xlsx",
+    "aba_saida": "Comparacao"
+  },
+  "regras_negocio": {
+    "coluna_descricao_razao": "Description",
+    "coluna_data_razao": "Transaction Date",
+    "coluna_valor_razao": "Base Amount",
+    "descricoes_validas_razao": [
+      "IOF A RECOLHER N/DATA",
+      "ESTORNO IOF A RECOLHER",
+      "COMISSAO AGENTE FINANCEIRO N/DATA"
+    ],
+    "coluna_data_consulta": "Retencao",
+    "coluna_valor_consulta": "Tributo.1"
+  }
+}
